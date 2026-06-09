@@ -1,6 +1,6 @@
 # Maison Dorée — React & Vite
 
-> **Live Demo:** _🔗 [link sẽ được cập nhật sau khi deploy]_
+> **Live Demo:** 🔗 [ecommerce-maison-doree-jewelry.vercel.app](https://ecommerce-maison-doree-jewelry.vercel.app)
 
 A modern, component-based React conversion of the **Maison Doree** luxury gold jewelry boutique website, originally designed by [TemplateMo](https://templatemo.com/tm-611-maison-doree).
 
@@ -196,7 +196,7 @@ npm run test
 
 This project is deployed on **Vercel** via the GitHub integration.
 
-> 🔗 **Live URL:** _[sẽ cập nhật sau khi deploy]_
+> 🔗 **Live URL:** [ecommerce-maison-doree-jewelry.vercel.app](https://ecommerce-maison-doree-jewelry.vercel.app)
 
 ### Deploy your own fork
 
